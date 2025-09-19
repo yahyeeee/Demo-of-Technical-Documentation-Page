@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OS Troubleshooting Guide</title>
+    <link rel="stylesheet" href="document.css">
+</head>
+<body>
+    <nav id="navbar">
+        <header>OS Troubleshooting</header>
+        <ul>
+            <li><a class="nav-link" href="#Introduction">Introduction</a></li>
+            <li><a class="nav-link" href="#Windows_Troubleshooting">Windows Troubleshooting</a></li>
+            <li><a class="nav-link" href="#macOS_Troubleshooting">macOS Troubleshooting</a></li>
+            <li><a class="nav-link" href="#Linux_Troubleshooting">Linux Troubleshooting</a></li>
+            <li><a class="nav-link" href="#Common_Solutions">Common Solutions</a></li>
+            <li><a class="nav-link" href="#References">References</a></li>
+        </ul>
+    </nav>
+    <main id="main-doc">
+        <section class="main-section" id="Introduction">
+            <header>Introduction</header>
+            <p>Welcome to the comprehensive guide for troubleshooting common issues across three major operating systems: Windows, macOS, and Linux. This documentation provides step-by-step solutions for everyday problems such as network connectivity, slow performance, and software malfunctions.</p>
+            <p>Understanding the basics of your operating system is the first step towards effective troubleshooting. We will cover fundamental checks, system diagnostics, and command-line tools to help you resolve issues efficiently.</p>
+        </section>
+        <section class="main-section" id="Windows_Troubleshooting">
+            <header>Windows Troubleshooting</header>
+            <p>Windows is the most widely used desktop OS. Here are some common issues and their solutions:</p>
+            <ul>
+                <li><strong>No Internet Connection:</strong> Check your Wi-Fi or Ethernet connection. Run the network troubleshooter.</li>
+                <li><strong>Slow Performance:</strong> Close unnecessary applications and check for background processes. You can use the Task Manager to identify resource-heavy programs.</li>
+            </ul>
+            <p>To run the network troubleshooter, follow these steps:</p>
+            <ol>
+                <li>Right-click the network icon in the taskbar.</li>
+                <li>Select "Troubleshoot problems."</li>
+            </ol>
+            <p>You can also use the command prompt to reset network settings:</p>
+            <code>
+                <p>netsh winsock reset</p>
+                <p>netsh int ip reset</p>
+                <p>ipconfig /release</p>
+                <p>ipconfig /renew</p>
+                <p>ipconfig /flushdns</p>
+            </code>
+        </section>
+        <section class="main-section" id="macOS_Troubleshooting">
+            <header>macOS Troubleshooting</header>
+            <p>macOS, known for its stability, can still have its share of issues. Here are some solutions:</p>
+            <p>If your Mac is running slow, try these steps:</p>
+            <ul>
+                <li>Restart your Mac.</li>
+                <li>Check for software updates in the App Store.</li>
+                <li>Clear unnecessary files and cache.</li>
+            </ul>
+            <p>The Activity Monitor is a powerful tool to identify what is slowing down your system. You can open it from `Applications/Utilities/Activity Monitor.app`.</p>
+            <p>For network issues, you can reset the PRAM or NVRAM. Here's a quick way to do it:</p>
+            <code>
+                <p>sudo nvram -c</p>
+                <p>sudo shutdown -r now</p>
+            </code>
+            <p>This command can help with various issues, but be careful when using it.</p>
+        </section>
+        <section class="main-section" id="Linux_Troubleshooting">
+            <header>Linux Troubleshooting</header>
+            <p>Linux offers great flexibility but can be challenging to troubleshoot for beginners. The command line is your most powerful tool.</p>
+            <p>To view system processes and identify what's using your CPU and memory, you can use the <code>top</code> or <code>htop</code> command:</p>
+            <code>
+                <p>top</p>
+            </code>
+            <p>Or for a more user-friendly view:</p>
+            <code>
+                <p>htop</p>
+            </code>
+            <p>To check your network status and connectivity, the <code>ping</code> and <code>ip</code> commands are essential.</p>
+            <p>Here are some examples:</p>
+            <ul>
+                <li><code>ping google.com</code></li>
+                <li><code>ip addr</code></li>
+                <li><code>ip route show</code></li>
+            </ul>
+        </section>
+        <section class="main-section" id="Common_Solutions">
+            <header>Common Solutions</header>
+            <p>Regardless of the operating system, some solutions are universally effective. These are the "first things to try" when a problem arises.</p>
+            <ol>
+                <li>Reboot your device.</li>
+                <li>Check for and install system updates.</li>
+                <li>Run a virus or malware scan.</li>
+            </ol>
+            <p>Remember that a simple restart can often clear up temporary software glitches and memory leaks.</p>
+        </section>
+        <section class="main-section" id="References">
+            <header>References</header>
+            <p>The information in this guide was compiled from various official and community resources. Here are the main sources:</p>
+            <ul>
+                <li><a href="https://support.microsoft.com/en-us/windows" target="_blank">Microsoft Windows Support</a></li>
+                <li><a href="https://support.apple.com/en-us/macos" target="_blank">Apple macOS Support</a></li>
+                <li><a href="https://help.ubuntu.com/" target="_blank">Ubuntu Community Help Wiki</a></li>
+            </ul>
+        </section>
+    </main>
+</body>
+</html>

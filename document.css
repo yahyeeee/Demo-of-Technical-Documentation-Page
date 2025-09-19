@@ -1,0 +1,125 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: gray;
+  color: black;
+  margin: 0;
+  font-size: 1em;
+  font-weight: normal;
+}
+
+#navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 300px;
+  height: 100%;
+  border-right: 2px solid rgb(28, 22, 14);
+  background-color: rgb(168, 170, 160);
+  padding: 20px;
+  box-sizing: border-box;
+  overflow-y: auto;
+ 
+}
+
+#navbar header {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+  color: black;
+}
+
+#navbar ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+#navbar li {
+  margin-bottom: 10px;
+}
+
+#navbar a.nav-link {
+  display: block;
+  padding: 10px;
+  text-decoration: none;
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
+  border-radius: 5px;
+}
+
+#navbar a.nav-link:hover {
+  background-color: rgb(90, 108, 63);
+  color: white;
+}
+
+#main-doc {
+  margin-left: 320px;
+  padding: 20px;
+}
+
+.main-section {
+  margin-bottom: 40px;
+}
+
+.main-section header {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: rgb(130, 58, 185);;
+  padding-bottom: 5px;
+  border-bottom: 2px solid rgb(130, 58, 185);;
+  margin-bottom: 15px;
+}
+
+code {
+  display: block;
+  background-color: rgb(152, 142, 142);
+  border: 1px solid rgb(9, 135, 157);
+  border-radius: 5px;
+  padding: 10px;
+  margin: 15px 0;
+  white-space: pre-wrap;
+  font-family: "Courier New", Courier, monospace;
+}
+
+code p {
+  margin: 0;
+}
+
+ul, ol {
+  margin: 10px 0 20px 20px;
+}
+
+/* Media Query for smaller screens */
+@media (max-width: 850px) {
+  #navbar {
+      position: static;
+      width: 100%;
+      height: auto;
+      border-right: none;
+      border-bottom: 2px solid rgb(21, 127, 234);
+      padding: 10px;
+  }
+
+  #navbar header {
+      text-align: left;
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+     
+  }
+
+  #main-doc {
+      margin-left: 0;
+      padding: 10px;
+  }
+
+  #navbar ul {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+  }
+
+  #navbar li {
+      margin: 5px;
+  }
+}
